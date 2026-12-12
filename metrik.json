@@ -1,0 +1,31 @@
+{
+  "model_final": "Linear Regression",
+  "metrik": [
+    {
+      "model": "Baseline",
+      "MAE": 0.826,
+      "RMSE": 1.087,
+      "R2": -0.145
+    },
+    {
+      "model": "Linear Regression",
+      "MAE": 0.676,
+      "RMSE": 0.886,
+      "R2": 0.239
+    },
+    {
+      "model": "Random Forest",
+      "MAE": 0.713,
+      "RMSE": 0.91,
+      "R2": 0.198
+    },
+    {
+      "model": "Random Forest (tuning)",
+      "MAE": 0.701,
+      "RMSE": 0.896,
+      "R2": 0.223
+    }
+  ],
+  "jumlah_data_latih": 3284,
+  "jumlah_data_uji": 728
+}
